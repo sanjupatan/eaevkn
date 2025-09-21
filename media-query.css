@@ -1,0 +1,95 @@
+
+@media  screen and (max-width: 768px) {
+    .nav-toggle-bar{
+        display: block;
+        margin-right: 20px;
+    }
+}
+
+@media  (max-width: 768px) {
+    .top-bar{
+        flex-direction: column;
+        align-items: flex-start;
+        width: 100%;
+        margin: 5px 0;
+    }
+    .top-bar a{
+        font-size: 16px;
+        padding: 5px 0;
+    }    
+}
+@media  (max-width: 768) {
+    .navbar{
+        flex-direction: column;
+        align-items: flex-start;
+        width: 100%;
+        margin: 5px 0;
+    }
+    .navbar a{
+        font-size: 16px;
+        padding: 5px 0;
+    }    
+}
+@media  (max-width: 768) {
+    .main-content{
+        flex-direction: column;
+        align-items: flex-start;
+        width: 100%;
+        margin: 5px 0;
+    }
+    
+}
+@media  (max-width: 768) {
+    .home-content{
+        flex-direction: column;
+        align-items: flex-start;
+        width: 100%;
+        margin: 5px 0;
+    }
+   
+}
+@media  (max-width: 768) {
+    .container{
+        flex-direction: column;
+        align-items: flex-start;
+        width: 100%;
+        margin: 5px 0;
+    }
+   
+}
+@media  (max-width: 768) {
+    .chatbots{
+        flex-direction: column;
+        align-items: flex-start;
+        width: 100%;
+        margin: 5px 0;
+    }
+   
+}
+@media  (max-width: 768) {
+    .services{
+        flex-direction: column;
+        align-items: flex-start;
+        width: 100%;
+        margin: 5px 0;
+    }
+   
+}
+@media  (max-width: 768) {
+    .why-choose-us{
+        flex-direction: column;
+        align-items: flex-start;
+        width: 100%;
+        margin: 5px 0;
+    }
+   
+}
+@media  (max-width: 768) {
+    .faq-container{
+        flex-direction: column;
+        align-items: flex-start;
+        width: 100%;
+        margin: 5px 0;
+    }
+   
+}
